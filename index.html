@@ -503,7 +503,7 @@
     background:rgba(212,175,55,.1);border:1px solid rgba(212,175,55,.4);flex:0 0 auto;}
   .cat-head h3{font-family:'Anton',sans-serif;font-weight:400;letter-spacing:1px;font-size:1.5rem;
     background:linear-gradient(180deg,#fff,var(--gold-light) 60%,var(--gold));-webkit-background-clip:text;background-clip:text;color:transparent;}
-  .cat-sub{font-family:'Great Vibes',cursive;color:var(--orange);font-size:1.3rem;margin:0 0 8px 60px;}
+  .cat-sub{font-family:'Great Vibes',cursive;color:var(--orange);font-size:1.3rem;margin:0 0 8px;}
   .items{list-style:none;}
   .item{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:13px 0;border-top:1px dashed rgba(212,175,55,.18);}
   .item:first-child{border-top:0;}
@@ -822,7 +822,7 @@
   var tabs = $('catTabs'), wrap = $('menuWrap');
   MENU.forEach(function(c){
     var a = document.createElement('a'); a.href = '#cat-'+c.id; a.textContent = c.t; a.dataset.id = c.id; tabs.appendChild(a);
-    var h = (c.img ? '<div class="cat-photo"><img src="assets/menu/'+c.img+'.jpg" alt="'+esc(c.t)+'" loading="lazy"></div>' : '') + '<div class="cat-head"><div class="cat-ico">'+c.ico+'</div><h3>'+esc(c.t)+'</h3></div>';
+    var h = (c.img ? '<div class="cat-photo"><img src="assets/menu/'+c.img+'.jpg" alt="'+esc(c.t)+'" loading="lazy"></div>' : '') + '<div class="cat-head"><h3>'+esc(c.t)+'</h3></div>';
     if(c.sub) h += '<div class="cat-sub">'+esc(c.sub)+'</div>';
     h += '<ul class="items">';
     c.items.forEach(function(it){
