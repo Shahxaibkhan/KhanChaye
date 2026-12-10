@@ -3,8 +3,44 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Khan Chaye — Coming Soon to Lahore</title>
-<meta name="description" content="Khan Chaye — Lahore's own chaye & paratha setup. Har Cup Mein Ek Kahani. Coming soon.">
+<title>Khan Chaye Lahore — Karak Chaye, Samosas &amp; Matka Biryani | Order on WhatsApp</title>
+<meta name="description" content="Khan Chaye, Nespak Housing Scheme, Lahore — karak chaye, matka tandoori chaye, royal samosas, chicken donuts, rolls &amp; matka biryani. Now open 2026–2027. Order online on WhatsApp or call 0343-4994409.">
+<meta name="keywords" content="Khan Chaye, chaye Lahore, karak chaye, doodh patti, matka chaye, samosa Lahore, matka biryani, Nespak Housing Scheme, Sutlej Avenue, tea and snacks Lahore, order on WhatsApp">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="theme-color" content="#0a0908">
+<meta name="geo.region" content="PK-PB">
+<meta name="geo.placename" content="Lahore">
+<link rel="apple-touch-icon" href="assets/logo-icon.png">
+<meta property="og:type" content="restaurant.restaurant">
+<meta property="og:site_name" content="Khan Chaye">
+<meta property="og:title" content="Khan Chaye Lahore — Har Cup Mein Ek Kahani">
+<meta property="og:description" content="Chaye, snacks &amp; chaat in Nespak Housing Scheme, Lahore. Browse the menu and order on WhatsApp.">
+<meta property="og:locale" content="en_PK">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Khan Chaye Lahore — Har Cup Mein Ek Kahani">
+<meta name="twitter:description" content="Karak chaye, royal samosas, matka biryani &amp; more. Order on WhatsApp.">
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"CafeOrCoffeeShop",
+  "name":"Khan Chaye",
+  "slogan":"Har Cup Mein Ek Kahani",
+  "description":"Chaye, snacks and chaat in Lahore: karak chaye, samosas, rolls, chicken donuts and matka biryani.",
+  "telephone":"+923434994409",
+  "servesCuisine":["Pakistani","Tea","Snacks"],
+  "priceRange":"Rs. 35 - Rs. 400",
+  "image":"assets/menu/chaye.jpg",
+  "logo":"assets/logo-icon.png",
+  "hasMenu":"#menu",
+  "address":{
+    "@type":"PostalAddress",
+    "streetAddress":"Sutlej Avenue, Block C2, Nespak Housing Scheme",
+    "addressLocality":"Lahore",
+    "addressCountry":"PK"
+  },
+  "potentialAction":{"@type":"OrderAction","target":"https://wa.me/923434994409"}
+}
+</script>
 <link rel="icon" type="image/png" href="assets/logo-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -422,6 +458,143 @@
   footer .fline{color:var(--muted);font-size:.78rem;letter-spacing:1px;}
   footer .fline span{color:var(--gold);}
 
+
+  /* ---------- NAV EXTRAS ---------- */
+  .nav-links{display:flex;align-items:center;gap:26px;}
+  .nav-links a.lnk{color:var(--cream);text-decoration:none;font-size:.78rem;letter-spacing:2px;text-transform:uppercase;opacity:.8;transition:.3s;}
+  .nav-links a.lnk:hover{color:var(--gold-light);opacity:1;}
+  .nav-cart{position:relative;background:linear-gradient(135deg,var(--orange),var(--orange-2));color:#fff;border:0;cursor:pointer;
+    padding:10px 20px;border-radius:999px;font:600 .8rem 'Poppins',sans-serif;letter-spacing:1px;text-transform:uppercase;}
+  .nav-cart b{display:inline-block;min-width:20px;padding:0 6px;margin-left:6px;border-radius:999px;background:#fff;color:var(--orange-2);font-size:.72rem;line-height:20px;}
+
+  /* ---------- MENU ---------- */
+  .menu{background:
+    radial-gradient(ellipse 70% 30% at 50% 0%, rgba(212,175,55,.08), transparent 70%),
+    var(--black);padding-bottom:140px;}
+  .cat-tabs{
+    position:sticky;top:78px;z-index:40;
+    display:flex;gap:10px;overflow-x:auto;scrollbar-width:none;
+    max-width:1100px;margin:0 auto 44px;padding:12px 4px;
+    background:linear-gradient(to bottom, var(--black) 70%, transparent);
+  }
+  .cat-tabs::-webkit-scrollbar{display:none;}
+  .cat-tabs a{
+    flex:0 0 auto;padding:9px 18px;border-radius:999px;text-decoration:none;
+    border:1px solid rgba(212,175,55,.28);color:var(--cream);font-size:.82rem;letter-spacing:.5px;transition:.3s;white-space:nowrap;
+  }
+  .cat-tabs a:hover,.cat-tabs a.on{background:linear-gradient(135deg,var(--gold),#b8912a);color:var(--black);border-color:transparent;font-weight:600;}
+
+  .menu-wrap{max-width:1100px;margin:0 auto;display:grid;grid-template-columns:repeat(2,1fr);gap:28px;}
+  .cat{
+    scroll-margin-top:150px;
+    position:relative;border-radius:22px;padding:28px 26px 18px;
+    background:linear-gradient(160deg, rgba(60,22,14,.55), rgba(20,18,16,.9) 55%);
+    border:1px solid rgba(212,175,55,.32);
+    box-shadow:inset 0 0 0 4px rgba(10,9,8,.6), inset 0 0 0 5px rgba(212,175,55,.12), 0 20px 50px rgba(0,0,0,.45);
+  }
+  .cat.wide{grid-column:1 / -1;}
+  .cat-photo{margin:-28px -26px 20px;border-radius:21px 21px 0 0;overflow:hidden;aspect-ratio:3/2;position:relative;}
+  .cat.wide .cat-photo{aspect-ratio:21/9;}
+  .cat-photo::after{content:'';position:absolute;inset:0;background:linear-gradient(to top,rgba(20,18,16,.95),transparent 45%);}
+  .cat-photo img{width:100%;height:100%;object-fit:cover;transition:transform .8s;}
+  .cat:hover .cat-photo img{transform:scale(1.06);}
+  .cat-head{display:flex;align-items:center;gap:14px;margin-bottom:6px;}
+  .cat-ico{width:46px;height:46px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:1.4rem;
+    background:rgba(212,175,55,.1);border:1px solid rgba(212,175,55,.4);flex:0 0 auto;}
+  .cat-head h3{font-family:'Anton',sans-serif;font-weight:400;letter-spacing:1px;font-size:1.5rem;
+    background:linear-gradient(180deg,#fff,var(--gold-light) 60%,var(--gold));-webkit-background-clip:text;background-clip:text;color:transparent;}
+  .cat-sub{font-family:'Great Vibes',cursive;color:var(--orange);font-size:1.3rem;margin:0 0 8px 60px;}
+  .items{list-style:none;}
+  .item{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:13px 0;border-top:1px dashed rgba(212,175,55,.18);}
+  .item:first-child{border-top:0;}
+  .item .nm{font-size:.98rem;font-weight:500;}
+  .item .nm small{display:block;color:var(--muted);font-weight:300;font-size:.74rem;margin-top:2px;}
+  .tag{display:inline-block;margin-left:8px;padding:2px 9px;border-radius:999px;background:linear-gradient(135deg,var(--gold),#b8912a);color:var(--black);font-size:.62rem;font-weight:700;letter-spacing:1px;text-transform:uppercase;vertical-align:middle;}
+  .opts{display:flex;gap:8px;flex-wrap:wrap;justify-content:flex-end;}
+  .opt{
+    cursor:pointer;display:inline-flex;align-items:center;gap:8px;
+    background:rgba(212,175,55,.08);border:1px solid rgba(212,175,55,.45);color:var(--gold-light);
+    border-radius:12px;padding:7px 12px;font:500 .82rem 'Poppins',sans-serif;transition:.25s;
+  }
+  .opt em{font-style:normal;font-size:.68rem;letter-spacing:1px;text-transform:uppercase;color:var(--muted);}
+  .opt .plus{width:20px;height:20px;border-radius:50%;background:var(--orange);color:#fff;display:inline-flex;align-items:center;justify-content:center;font-size:1rem;line-height:1;}
+  .opt:hover{background:var(--orange);border-color:var(--orange);color:#fff;transform:translateY(-2px);}
+  .opt:hover em{color:#ffe7d6;}
+  .opt:hover .plus{background:#fff;color:var(--orange-2);}
+  .opt .q{background:#fff;color:var(--orange-2);border-radius:999px;font-size:.68rem;font-weight:700;padding:1px 7px;}
+  .menu-note{text-align:center;color:var(--muted);font-size:.8rem;margin-top:34px;font-weight:300;}
+
+  /* ---------- FLOATING BAR ---------- */
+  .cart-bar{
+    position:fixed;left:50%;bottom:18px;transform:translate(-50%,140%);z-index:60;
+    width:min(520px,calc(100% - 28px));display:flex;align-items:center;justify-content:space-between;
+    padding:15px 22px;border:0;cursor:pointer;border-radius:999px;color:#fff;font:600 .95rem 'Poppins',sans-serif;
+    background:linear-gradient(135deg,var(--orange),var(--orange-2));box-shadow:0 14px 40px rgba(224,123,57,.5);
+    transition:transform .45s cubic-bezier(.2,.9,.3,1.2);
+  }
+  .cart-bar.show{transform:translate(-50%,0);}
+  .cb-count{display:inline-block;min-width:26px;height:26px;line-height:26px;text-align:center;border-radius:50%;background:#fff;color:var(--orange-2);margin-right:8px;font-size:.82rem;}
+
+  /* ---------- DRAWER ---------- */
+  .overlay{position:fixed;inset:0;background:rgba(0,0,0,.65);backdrop-filter:blur(3px);opacity:0;pointer-events:none;transition:.3s;z-index:80;}
+  .overlay.show{opacity:1;pointer-events:auto;}
+  .drawer{
+    position:fixed;top:0;right:0;bottom:0;width:min(440px,100%);z-index:90;display:flex;flex-direction:column;
+    background:var(--charcoal);border-left:1px solid rgba(212,175,55,.35);transform:translateX(105%);transition:transform .4s cubic-bezier(.2,.8,.2,1);
+  }
+  .drawer.show{transform:none;}
+  .drawer-head{display:flex;align-items:center;justify-content:space-between;padding:20px 24px;border-bottom:1px solid rgba(212,175,55,.2);}
+  .drawer-head h3{font-family:'Anton',sans-serif;font-weight:400;letter-spacing:1px;font-size:1.4rem;color:var(--gold-light);}
+  .x{background:none;border:0;color:var(--cream);font-size:2rem;line-height:1;cursor:pointer;}
+  .drawer-body{flex:1;overflow-y:auto;padding:12px 24px 20px;}
+  .empty{text-align:center;color:var(--muted);padding:40px 0;font-weight:300;}
+  .ci{display:flex;align-items:center;gap:12px;padding:12px 0;border-bottom:1px dashed rgba(212,175,55,.18);}
+  .ci .info{flex:1;font-size:.92rem;}
+  .ci .info small{display:block;color:var(--muted);font-size:.74rem;}
+  .step{display:inline-flex;align-items:center;border:1px solid rgba(212,175,55,.4);border-radius:999px;}
+  .step button{width:30px;height:30px;background:none;border:0;color:var(--gold-light);font-size:1.1rem;cursor:pointer;}
+  .step span{min-width:22px;text-align:center;font-size:.88rem;}
+  .ci .lp{min-width:74px;text-align:right;font-weight:600;color:var(--gold-light);font-size:.88rem;}
+  #orderForm{margin-top:22px;}
+  .seg{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:14px;}
+  .seg input{position:absolute;opacity:0;pointer-events:none;}
+  .seg span{display:block;text-align:center;padding:11px;border-radius:12px;border:1px solid rgba(212,175,55,.35);cursor:pointer;font-size:.85rem;transition:.25s;}
+  .seg input:checked + span{background:linear-gradient(135deg,var(--gold),#b8912a);color:var(--black);font-weight:600;border-color:transparent;}
+  .f{display:block;font-size:.72rem;letter-spacing:1.5px;text-transform:uppercase;color:var(--muted);margin-bottom:12px;}
+  .f input,.f textarea{display:block;width:100%;margin-top:6px;padding:12px 14px;border-radius:12px;background:var(--black);color:var(--cream);
+    border:1px solid rgba(212,175,55,.25);font:400 .95rem 'Poppins',sans-serif;resize:vertical;text-transform:none;letter-spacing:0;}
+  .f input:focus,.f textarea:focus{outline:0;border-color:var(--orange);}
+  .err{color:#ff8a7a;font-size:.82rem;min-height:1em;}
+  .drawer-foot{padding:16px 24px 22px;border-top:1px solid rgba(212,175,55,.2);background:var(--black);}
+  .sum{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:12px;color:var(--muted);}
+  .sum strong{font-family:'Anton',sans-serif;font-weight:400;font-size:1.6rem;color:var(--gold-light);letter-spacing:1px;}
+  .btn-wa{width:100%;justify-content:center;border:0;cursor:pointer;background:linear-gradient(135deg,#25d366,#128c4a);color:#fff;box-shadow:0 8px 30px rgba(37,211,102,.3);font-family:'Poppins',sans-serif;}
+  .btn-wa:hover{transform:translateY(-2px);}
+  .clear{display:block;margin:12px auto 0;background:none;border:0;color:var(--muted);font:300 .8rem 'Poppins',sans-serif;cursor:pointer;text-decoration:underline;}
+  .toast{position:fixed;left:50%;top:92px;transform:translate(-50%,-20px);opacity:0;z-index:100;pointer-events:none;
+    background:var(--gold);color:var(--black);padding:10px 20px;border-radius:999px;font-size:.85rem;font-weight:600;transition:.3s;}
+  .toast.show{opacity:1;transform:translate(-50%,0);}
+
+  /* ---------- STORY (re-tuned) ---------- */
+  .story .gallery-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:24px;max-width:1100px;margin:0 auto;}
+  .story .gallery-item{position:relative;border-radius:20px;overflow:hidden;aspect-ratio:4/5;border:1px solid rgba(212,175,55,.18);}
+  .story .gallery-item img{width:100%;height:100%;object-fit:cover;transition:transform .6s;}
+  .story .gallery-item:hover img{transform:scale(1.08);}
+  .story .gallery-item .cap{position:absolute;left:0;right:0;bottom:0;padding:22px 20px;background:linear-gradient(to top,rgba(0,0,0,.85),transparent);font-size:.85rem;letter-spacing:1px;color:var(--gold-light);text-transform:uppercase;}
+  .reveal{opacity:0;transform:translateY(26px);transition:opacity .8s,transform .8s;}
+  .reveal.in{opacity:1;transform:none;}
+
+  @media (max-width:860px){
+    .menu-wrap{grid-template-columns:1fr;}
+    .nav-links .lnk{display:none;}
+    .brand-mark span{display:none;}
+    .cat-tabs{top:70px;}
+  }
+  @media (max-width:520px){
+    .cat{padding:22px 16px 12px;} .cat-photo{margin:-22px -16px 16px;}
+    .item{flex-direction:column;align-items:flex-start;gap:10px;}
+    .opts{justify-content:flex-start;}
+  }
   @media (max-width:600px){
     section{padding:80px 6vw;}
     .cta-row{flex-direction:column;width:100%;}
@@ -438,7 +611,12 @@
     <img src="assets/logo-icon.png" alt="Khan Chaye icon">
     <span>KHAN CHAYE</span>
   </div>
-  <a class="cta-mini" href="https://wa.me/923434994409" target="_blank" rel="noopener">WhatsApp</a>
+  <div class="nav-links">
+    <a class="lnk" href="#menu">Menu</a>
+    <a class="lnk" href="#story">Our Story</a>
+    <a class="lnk" href="#contact">Contact</a>
+    <button class="nav-cart" id="navCart" type="button">Order<b id="navCount">0</b></button>
+  </div>
 </header>
 
 <section class="hero">
@@ -446,7 +624,7 @@
   <div class="steam" style="left:50%; animation-delay:1.2s;"></div>
   <div class="steam" style="left:56%; animation-delay:2.4s;"></div>
 
-  <span class="eyebrow">Lahore, Pakistan</span>
+  <span class="eyebrow">Lahore, Pakistan · 2026–2027</span>
 
   <div class="logo-wrap">
     <img src="assets/logo-icon.png" alt="Khan Chaye logo — steaming chaye glass topped with a Peshawari cap, bearded base">
@@ -456,14 +634,14 @@
 
   <p class="tagline-script">Har Cup Mein Ek Kahani</p>
 
-  <p class="sub">Strong chaye, hot parathay, and the kind of setup where one cup turns into an hour and strangers end up telling you their life story. <strong>Chaye bhi kahani hai</strong> — and ours is just about to begin.</p>
+  <p class="sub">Strong chaye, hot parathay, and the kind of setup where one cup turns into an hour and strangers end up telling you their life story. <strong>Chaye bhi kahani hai</strong> — and ours is being told every day, one cup at a time.</p>
 
-  <div class="badge-soon">Coming Soon</div>
+  <div class="badge-soon">Now Open</div>
 
   <div class="cta-row">
-    <a class="btn btn-primary" href="https://wa.me/923434994409" target="_blank" rel="noopener">
-      <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.5 14.4c-.3-.1-1.7-.9-2-1-.3-.1-.5-.1-.7.1s-.8 1-.9 1.2c-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6.1-.1.3-.3.4-.5.1-.1.2-.3.3-.4.1-.2 0-.4 0-.5C10 9 9.5 7.7 9.3 7.2c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.3.3-1 1-1 2.4s1 2.8 1.2 3c.1.2 2.1 3.2 5 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.7-.7 1.9-1.3.2-.7.2-1.2.2-1.3-.1-.1-.3-.2-.6-.3z"/><path d="M12 2a10 10 0 0 0-8.6 15L2 22l5.2-1.4A10 10 0 1 0 12 2zm0 18.1c-1.6 0-3.1-.4-4.5-1.2l-.3-.2-3.1.8.8-3-.2-.3A8.1 8.1 0 1 1 12 20.1z"/></svg>
-      Message us on WhatsApp
+    <a class="btn btn-primary" href="#menu">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 8h1a4 4 0 0 1 0 8h-1"/><path d="M2 8h16v9a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4z"/></svg>
+      Order Now
     </a>
     <a class="btn btn-outline" href="tel:+923434994409">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6 19.8 19.8 0 0 1-3.1-8.7A2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.3 1.8.6 2.7a2 2 0 0 1-.5 2.1L8 9.6a16 16 0 0 0 6 6l1.1-1.2a2 2 0 0 1 2.1-.5c.9.3 1.8.5 2.7.6a2 2 0 0 1 1.7 2z"/></svg>
@@ -474,65 +652,91 @@
   <div class="scroll-cue"><span class="line"></span>Scroll</div>
 </section>
 
-<section class="story">
+<section class="menu" id="menu">
+  <div class="section-head">
+    <span class="kicker">The Menu</span>
+    <h2>Pick Your Kahani</h2>
+    <p>Chaye, snacks &amp; chaat — fresh and garam. Add what you like, and your order lands straight on our WhatsApp.</p>
+  </div>
+
+  <nav class="cat-tabs" id="catTabs" aria-label="Menu categories"></nav>
+
+  <div class="menu-wrap" id="menuWrap"></div>
+  <p class="menu-note">Prices in PKR. Delivery charges, if any, are confirmed with you on WhatsApp.</p>
+</section>
+
+<section class="story" id="story">
   <div class="section-head">
     <span class="kicker">The Kahani</span>
     <h2>Chaye Bhi Kahani Hai</h2>
-    <p>Ask anyone in Lahore — the best conversations happen over a garam cup. Khan Chaye is being built around that exact moment: strangers turning into friends, one refill turning into an hour, everyone leaving a little lighter than they came.</p>
-  </div>
-  <div class="story-grid">
-    <div class="story-card">
-      <div class="glyph"><svg viewBox="0 0 24 24" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M18 8h1a4 4 0 0 1 0 8h-1"/><path d="M2 8h16v9a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4z"/><line x1="6" y1="2" x2="6" y2="4"/><line x1="10" y1="2" x2="10" y2="4"/><line x1="14" y1="2" x2="14" y2="4"/></svg></div>
-      <h3>Har Cup Mein Ek Kahani</h3>
-      <p>Every cup carries a bit of Lahore's streets, its mornings, and the people who gather over it.</p>
-    </div>
-    <div class="story-card">
-      <div class="glyph"><svg viewBox="0 0 24 24" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M21 11.5a8.5 8.5 0 0 1-8.5 8.5 8.4 8.4 0 0 1-4.3-1.2L3 20l1.3-5A8.4 8.4 0 0 1 3 11.5 8.5 8.5 0 0 1 11.5 3 8.5 8.5 0 0 1 21 11.5z"/></svg></div>
-      <h3>Log Khulte Hain Chaye Pe</h3>
-      <p>Something about steam and cardamom makes it easier to talk — an old memory, a secret, a rant about the day. That's the real recipe.</p>
-    </div>
-    <div class="story-card">
-      <div class="glyph"><svg viewBox="0 0 24 24" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H7a4 4 0 0 0-4 4v2"/><circle cx="10" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg></div>
-      <h3>Chaye Connects People</h3>
-      <p>A setup built for the tapri culture — where strangers become regulars over a single cup.</p>
-    </div>
-  </div>
-</section>
-
-<section class="gallery">
-  <div class="section-head">
-    <span class="kicker">A Sneak Peek</span>
-    <h2>Brewing In The Background</h2>
-    <p>We're not open yet, but here's a taste of the identity we're building Khan Chaye around.</p>
+    <p>Ask anyone in Lahore — the best conversations happen over a garam cup. Khan Chaye is built around that exact moment: strangers turning into friends, one refill turning into an hour, everyone leaving a little lighter than they came.</p>
   </div>
   <div class="gallery-grid">
     <div class="gallery-item">
-      <img src="assets/cup-mockup.png" alt="Khan Chaye branded cup mockup">
+      <img src="assets/cup-mockup.png" alt="Khan Chaye branded cup" loading="lazy">
       <div class="cap">The Cup</div>
     </div>
     <div class="gallery-item">
-      <img src="assets/brand-hero.png" alt="Khan Chaye logo over milk cans and fire">
+      <img src="assets/brand-hero.png" alt="Khan Chaye logo over milk cans and fire" loading="lazy">
       <div class="cap">The Setup</div>
     </div>
     <div class="gallery-item">
-      <img src="assets/icon-glow.png" alt="Khan Chaye glowing icon on black">
+      <img src="assets/icon-glow.png" alt="Khan Chaye glowing icon" loading="lazy">
       <div class="cap">The Mark</div>
     </div>
   </div>
 </section>
 
-<section class="contact">
+<!-- Floating cart bar -->
+<button class="cart-bar" id="cartBar" type="button" aria-label="View your order">
+  <span class="cb-left"><span class="cb-count" id="cbCount">0</span> <span>View Order</span></span>
+  <span class="cb-total" id="cbTotal">Rs. 0</span>
+</button>
+
+<!-- Cart drawer -->
+<div class="overlay" id="overlay"></div>
+<aside class="drawer" id="drawer" aria-hidden="true" aria-label="Your order">
+  <div class="drawer-head">
+    <h3>Your Order</h3>
+    <button type="button" class="x" id="closeDrawer" aria-label="Close">&times;</button>
+  </div>
+  <div class="drawer-body">
+    <div id="cartItems"></div>
+    <form id="orderForm" autocomplete="on" novalidate>
+      <div class="seg" role="radiogroup" aria-label="Order type">
+        <label><input type="radio" name="otype" value="Delivery" checked><span>Delivery</span></label>
+        <label><input type="radio" name="otype" value="Pickup"><span>Pickup</span></label>
+      </div>
+      <label class="f">Your name<input type="text" id="fName" name="name" placeholder="e.g. Ahmed" required></label>
+      <label class="f">Phone number<input type="tel" id="fPhone" name="tel" placeholder="03xx xxxxxxx" inputmode="tel" required></label>
+      <label class="f" id="addrWrap">Delivery address<textarea id="fAddr" name="address" rows="2" placeholder="House / street / area"></textarea></label>
+      <label class="f">Notes (optional)<textarea id="fNote" rows="2" placeholder="Less sugar, extra spicy…"></textarea></label>
+      <div class="err" id="formErr" role="alert"></div>
+    </form>
+  </div>
+  <div class="drawer-foot">
+    <div class="sum"><span>Subtotal</span><strong id="subTotal">Rs. 0</strong></div>
+    <button type="button" class="btn btn-wa" id="sendWA">
+      <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.5 14.4c-.3-.1-1.7-.9-2-1-.3-.1-.5-.1-.7.1s-.8 1-.9 1.2c-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6.1-.1.3-.3.4-.5.1-.1.2-.3.3-.4.1-.2 0-.4 0-.5C10 9 9.5 7.7 9.3 7.2c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.3.3-1 1-1 2.4s1 2.8 1.2 3c.1.2 2.1 3.2 5 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.7-.7 1.9-1.3.2-.7.2-1.2.2-1.3-.1-.1-.3-.2-.6-.3z"/><path d="M12 2a10 10 0 0 0-8.6 15L2 22l5.2-1.4A10 10 0 1 0 12 2zm0 18.1c-1.6 0-3.1-.4-4.5-1.2l-.3-.2-3.1.8.8-3-.2-.3A8.1 8.1 0 1 1 12 20.1z"/></svg>
+      Send Order on WhatsApp
+    </button>
+    <button type="button" class="clear" id="clearCart">Clear order</button>
+  </div>
+</aside>
+<div class="toast" id="toast" role="status"></div>
+
+<section class="contact" id="contact">
   <div class="inner">
     <div class="location-pin">
       <svg viewBox="0 0 24 24" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
-      Lahore, Pakistan — address dropping soon
+      Sutlej Avenue, Block C2, Nespak Housing Scheme, Lahore
     </div>
     <div class="section-head" style="margin-bottom:10px;">
       <h2>Let's Stay In Touch</h2>
-      <p>Not operational just yet — but the kettle's on. Say hello, tell us your favourite chaye kahani, and we'll let you know the moment we open.</p>
+      <p>The kettle's always on. Say hello, tell us your favourite chaye kahani, or get in touch to place an order.</p>
     </div>
     <div class="phone-display">+92 3434 994409</div>
-    <div class="phone-note">Call or WhatsApp — we reply to real humans, not bots (yet).</div>
+    <div class="phone-note">For delivery — call or WhatsApp. We reply to real humans, not bots (yet).</div>
 
     <div class="contact-cards">
       <a class="contact-card" href="https://wa.me/923434994409" target="_blank" rel="noopener">
@@ -554,8 +758,166 @@
 <footer>
   <img src="assets/logo-icon.png" alt="Khan Chaye">
   <div class="footer-tagline">Har Cup Mein Ek Kahani</div>
-  <div class="fline">© 2026 Khan Chaye · Lahore &nbsp;—&nbsp; <span>Coming Soon</span></div>
+  <div class="fline">© 2026–2027 Khan Chaye · Lahore &nbsp;—&nbsp; <span>Now Open</span></div>
 </footer>
 
+<script>
+(function(){
+  var WA = '923434994409';
+  var MENU = [
+    {id:'chaye', img:'chaye', t:'Chaye Corner', ico:'☕', sub:'Large cup or full mug', wide:true, items:[
+      {n:'Karak Chaye', v:[['Large',150],['Mug',280]]},
+      {n:'Doodh Patti', v:[['Large',170],['Mug',300]]},
+      {n:'Elaichi Chaye', v:[['Large',190],['Mug',330]]},
+      {n:'Masala Chaye', v:[['Large',190],['Mug',330]]},
+      {n:'Gur Chaye', v:[['Large',180],['Mug',310]]},
+      {n:'Khan Special Malai', tag:'Signature', v:[['Large',250],['Mug',400]]},
+      {n:'Kehwa', v:[['Large',150],['Mug',280]]},
+      {n:'Chocolate Chaye', v:[['Large',250],['Mug',380]]},
+      {n:'Kashmiri Chaye', v:[['',280]]},
+      {n:'Matka Tandoori Chaye', tag:'Must Try', v:[['',180]]},
+      {n:'Coffee', v:[['',300]]}
+    ]},
+    {id:'egg', img:'egg', t:'Egg Special', ico:'🍳', items:[
+      {n:'Boiled Egg', v:[['',80]]},
+      {n:'Fried Egg', v:[['',120]]}
+    ]},
+    {id:'rolls', img:'rolls', t:'Rolls', ico:'🌯', items:[
+      {n:'Aloo Roll', v:[['',50]]},
+      {n:'Kabab Roll', v:[['',120]]},
+      {n:'Malai Crunch Roll', v:[['',170]]},
+      {n:'Chicken Shawarma', v:[['',190]]}
+    ]},
+    {id:'tea', img:'tea', t:'Tea-Time Snacks', ico:'🍞', items:[
+      {n:'Bun Maska', v:[['',190]]},
+      {n:'Cake Rusk', sm:'4 pieces', v:[['',100]]}
+    ]},
+    {id:'donuts', img:'donuts', t:'Chicken Donuts', ico:'🍩', items:[
+      {n:'Chicken Donuts', v:[['2 Pcs',160],['5 Pcs',350]]}
+    ]},
+    {id:'fries', img:'fries', t:'Chicken Fries', ico:'🍟', items:[
+      {n:'Chicken Fries', v:[['6 Pcs',160],['10 Pcs',220]]}
+    ]},
+    {id:'biryani', img:'biryani', t:'Matka Biryani', ico:'🍲', items:[
+      {n:'Matka Biryani', v:[['Half',200],['Full',380]]}
+    ]},
+    {id:'samosa', img:'samosa', t:"Khan's Royal Samosas", ico:'🥟', sub:'“Shahi Zaiqa, Har Bite Mein.”', items:[
+      {n:'Royal Aloo Samosa', v:[['',35]]},
+      {n:'Nawabi Shami Samosa', v:[['',60]]},
+      {n:'Mughlai Keema Samosa', v:[['',70]]},
+      {n:'Shahi Chicken Cheese Samosa', v:[['',80]]},
+      {n:'Malai Boti Samosa', v:[['',80]]},
+      {n:'Royal Pizza Samosa', v:[['',90]]}
+    ]}
+  ];
+
+  var $ = function(id){return document.getElementById(id);};
+  var cart = [];
+  try { cart = JSON.parse(localStorage.getItem('kc_cart')||'[]'); if(!Array.isArray(cart)) cart=[]; } catch(e){ cart=[]; }
+  var money = function(n){ return 'Rs. ' + n.toLocaleString('en-PK'); };
+  var save = function(){ try{ localStorage.setItem('kc_cart', JSON.stringify(cart)); }catch(e){} };
+  var esc = function(s){ return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];}); };
+
+  /* ---- render menu ---- */
+  var tabs = $('catTabs'), wrap = $('menuWrap');
+  MENU.forEach(function(c){
+    var a = document.createElement('a'); a.href = '#cat-'+c.id; a.textContent = c.t; a.dataset.id = c.id; tabs.appendChild(a);
+    var h = (c.img ? '<div class="cat-photo"><img src="assets/menu/'+c.img+'.jpg" alt="'+esc(c.t)+'" loading="lazy"></div>' : '') + '<div class="cat-head"><div class="cat-ico">'+c.ico+'</div><h3>'+esc(c.t)+'</h3></div>';
+    if(c.sub) h += '<div class="cat-sub">'+esc(c.sub)+'</div>';
+    h += '<ul class="items">';
+    c.items.forEach(function(it){
+      h += '<li class="item"><div class="nm">'+esc(it.n)+(it.tag?'<span class="tag">'+esc(it.tag)+'</span>':'')+(it.sm?'<small>'+esc(it.sm)+'</small>':'')+'</div><div class="opts">';
+      it.v.forEach(function(v){
+        h += '<button type="button" class="opt" data-add="'+esc(it.n)+'|'+esc(v[0])+'|'+v[1]+'">'+(v[0]?'<em>'+esc(v[0])+'</em>':'')+'<span>'+money(v[1])+'</span><span class="plus">+</span></button>';
+      });
+      h += '</div></li>';
+    });
+    h += '</ul>';
+    var s = document.createElement('div'); s.className = 'cat reveal'+(c.wide?' wide':''); s.id = 'cat-'+c.id; s.innerHTML = h; wrap.appendChild(s);
+  });
+
+  /* ---- cart ops ---- */
+  var key = function(n,v){return n+'|'+v;};
+  function add(n,v,p){
+    var k = key(n,v), f = cart.filter(function(x){return x.k===k;})[0];
+    if(f) f.q++; else cart.push({k:k,n:n,v:v,p:p,q:1});
+    save(); update(); toast(n+(v?' ('+v+')':'')+' added');
+  }
+  function change(k,d){
+    cart = cart.map(function(x){ if(x.k===k) x.q+=d; return x; }).filter(function(x){return x.q>0;});
+    save(); update();
+  }
+  function totals(){ var q=0,t=0; cart.forEach(function(x){q+=x.q;t+=x.q*x.p;}); return {q:q,t:t}; }
+
+  function update(){
+    var T = totals();
+    $('cbCount').textContent = T.q; $('cbTotal').textContent = money(T.t); $('subTotal').textContent = money(T.t);
+    $('cartBar').classList.toggle('show', T.q>0 && !$('drawer').classList.contains('show'));
+    $('navCount').textContent = T.q;
+    var box = $('cartItems');
+    if(!cart.length){ box.innerHTML = '<div class="empty">Your order is empty.<br>Add something from the menu ☕</div>'; return; }
+    box.innerHTML = cart.map(function(x){
+      return '<div class="ci"><div class="info">'+esc(x.n)+(x.v?'<small>'+esc(x.v)+' · '+money(x.p)+'</small>':'<small>'+money(x.p)+'</small>')+'</div>'+
+        '<div class="step"><button type="button" data-d="-1" data-k="'+esc(x.k)+'" aria-label="Less">−</button><span>'+x.q+'</span><button type="button" data-d="1" data-k="'+esc(x.k)+'" aria-label="More">+</button></div>'+
+        '<div class="lp">'+money(x.p*x.q)+'</div></div>';
+    }).join('');
+  }
+
+  var tt;
+  function toast(m){ var t=$('toast'); t.textContent=m; t.classList.add('show'); clearTimeout(tt); tt=setTimeout(function(){t.classList.remove('show');},1400); }
+
+  function openDrawer(){ $('drawer').classList.add('show'); $('overlay').classList.add('show'); $('drawer').setAttribute('aria-hidden','false'); update(); }
+  function closeDrawer(){ $('drawer').classList.remove('show'); $('overlay').classList.remove('show'); $('drawer').setAttribute('aria-hidden','true'); update(); }
+
+  wrap.addEventListener('click', function(e){
+    var b = e.target.closest('[data-add]'); if(!b) return;
+    var p = b.getAttribute('data-add').split('|');
+    add(p[0], p[1], parseInt(p[2],10));
+  });
+  $('cartItems').addEventListener('click', function(e){
+    var b = e.target.closest('[data-k]'); if(!b) return;
+    change(b.getAttribute('data-k'), parseInt(b.getAttribute('data-d'),10));
+  });
+  $('cartBar').onclick = openDrawer; $('navCart').onclick = openDrawer;
+  $('closeDrawer').onclick = closeDrawer; $('overlay').onclick = closeDrawer;
+  document.addEventListener('keydown', function(e){ if(e.key==='Escape') closeDrawer(); });
+  $('clearCart').onclick = function(){ if(cart.length && confirm('Clear your whole order?')){ cart=[]; save(); update(); } };
+
+  var otype = function(){ return document.querySelector('input[name=otype]:checked').value; };
+  document.querySelectorAll('input[name=otype]').forEach(function(r){
+    r.addEventListener('change', function(){ $('addrWrap').style.display = otype()==='Delivery' ? '' : 'none'; });
+  });
+
+  /* ---- send to WhatsApp ---- */
+  $('sendWA').onclick = function(){
+    var err = $('formErr'); err.textContent = '';
+    if(!cart.length){ err.textContent = 'Please add at least one item.'; return; }
+    var name = $('fName').value.trim(), tel = $('fPhone').value.trim(), addr = $('fAddr').value.trim(), note = $('fNote').value.trim();
+    if(!name){ err.textContent = 'Please enter your name.'; $('fName').focus(); return; }
+    if(tel.replace(/\D/g,'').length < 10){ err.textContent = 'Please enter a valid phone number.'; $('fPhone').focus(); return; }
+    if(otype()==='Delivery' && !addr){ err.textContent = 'Please enter your delivery address.'; $('fAddr').focus(); return; }
+    var L = ['*New Order — Khan Chaye*',''];
+    cart.forEach(function(x){ L.push('• '+x.q+' x '+x.n+(x.v?' ('+x.v+')':'')+' — '+money(x.p*x.q)); });
+    L.push('', '*Subtotal: '+money(totals().t)+'*', '(Delivery charges, if any, extra)', '');
+    L.push('*Type:* '+otype(), '*Name:* '+name, '*Phone:* '+tel);
+    if(otype()==='Delivery') L.push('*Address:* '+addr);
+    if(note) L.push('*Notes:* '+note);
+    var url = 'https://wa.me/'+WA+'?text='+encodeURIComponent(L.join('\n'));
+    window.open(url, '_blank', 'noopener');
+  };
+
+  /* ---- scrollspy + reveal ---- */
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(es){ es.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('in'); } }); },{threshold:.08});
+    document.querySelectorAll('.reveal').forEach(function(el){io.observe(el);});
+    var spy = new IntersectionObserver(function(es){ es.forEach(function(e){ if(e.isIntersecting){
+      document.querySelectorAll('.cat-tabs a').forEach(function(a){ a.classList.toggle('on', a.dataset.id === e.target.id.slice(4)); });
+    }});},{rootMargin:'-35% 0px -55% 0px'});
+    document.querySelectorAll('.cat').forEach(function(el){spy.observe(el);});
+  } else { document.querySelectorAll('.reveal').forEach(function(el){el.classList.add('in');}); }
+
+  update();
+})();
+</script>
 </body>
 </html>
